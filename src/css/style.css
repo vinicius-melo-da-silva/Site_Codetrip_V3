@@ -53,6 +53,12 @@ body {
     margin-bottom: 5px;
 }
 
+.logo-img {
+    width: 120px;
+    height: 120px;
+    object-fit: contain;
+}
+
 .logo .tagline {
     font-size: 12px;
     opacity: 0.9;
